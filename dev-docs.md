@@ -1,18 +1,9 @@
-# Steps to package and publish this extension
+# Packaging and publishing
 
-`git clone https://github.com/sanamhub/sanam-dark-pro.git`
+Needs Node 24. Raise `version` in `package.json` and add a `CHANGELOG.md` entry first.
 
-`cd sanam-dark-pro`
-
-`npm install -g vsce`
-
-`vsce login sanam`
-
-`vsce package`
-
-`vsce publish`
-
-**Note**
-
-1. You need to have nodejs installed
-2. Changing version number is mandatory while updating extension
+```sh
+npx @vscode/vsce@4.1.1 package
+npx @vscode/vsce@4.1.1 login sanam
+npx @vscode/vsce@4.1.1 publish
+```

@@ -2,7 +2,7 @@
   "name": "sanam-dark-pro",
   "displayName": "Sanam Dark Pro",
   "publisher": "sanam",
-  "description": "Dark color theme extension for VS Code with green ascent",
+  "description": "Dark color theme for VS Code with a green accent",
   "icon": "images/icon/icon.png",
   "version": "0.0.4",
   "engines": {
@@ -23,5 +23,9 @@
         "path": "./themes/sanam-dark-pro-color-theme.json"
       }
     ]
+  },
+  "homepage": "https://github.com/sanamhub/sanam-dark-pro#readme",
+  "bugs": {
+    "url": "https://github.com/sanamhub/sanam-dark-pro/issues"
   }
 }
