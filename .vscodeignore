@@ -3,3 +3,5 @@
 .gitignore
 vsc-extension-quickstart.md
 dev-docs.md
+.github/**
+*.vsix

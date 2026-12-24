@@ -1,6 +1,6 @@
 # Sanam Dark Pro
 
-Dark color theme extension for VS Code having green ascent
+Dark color theme for VS Code with a green accent. Install it from the [Visual Studio Marketplace](https://marketplace.visualstudio.com/items?itemName=sanam.sanam-dark-pro).
 
 [![Open in Visual Studio Code](https://open.vscode.dev/badges/open-in-vscode.svg)](https://open.vscode.dev/sanamhub/sanam-dark-pro)
 
